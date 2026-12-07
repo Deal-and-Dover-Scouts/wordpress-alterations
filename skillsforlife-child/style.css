@@ -3,3 +3,16 @@
  Template:     skillsforlife
  Version:      1.0
 */
+
+/* Explorers badge on Scout Group lists: keep the modern lowercase
+   "explorers" logo and dark teal colour (the 7.0.32 bundled extension
+   switched to an older uppercase logo on blue). !important is needed
+   because the theme's inc/wpsl/sfl_wpsl.css loads after this file. */
+.sfl_wpsl_has_explorers.sfl_wpsl_logo {
+    background-color: #00425E !important;
+    background-image: url(img/logo-explorers.svg) !important;
+}
+.sfl_wpsl_sections_list.logo .sfl_wpsl_has_explorers,
+.sfl_wpsl_section_contentdivlogo .sfl_wpsl_has_explorers {
+    background-image: url(img/logo-explorers.svg) !important;
+}
